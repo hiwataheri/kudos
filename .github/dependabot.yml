@@ -1,0 +1,6 @@
+version 2
+updates:
+pkg-ecosystem: “npm”
+directory: “/“
+schedule:
+interval: “daily”
